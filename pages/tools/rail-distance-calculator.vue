@@ -102,8 +102,8 @@ const faqs = [
     a: 'Еврофура быстрее на коротких и средних расстояниях и удобна доставкой от двери до двери. Контейнер или вагон по железной дороге выгоднее на дальних маршрутах свыше 1500 км и при тяжёлых грузах от 22 до 68 тонн.'
   },
   {
-    q: 'Включён ли НДС 12% в расчёт стоимости?',
-    a: 'Внутренние перевозки по Казахстану стандартно включают НДС 12%. Точную стоимость с учётом подачи транспорта и погрузки менеджер рассчитает за 15 минут.'
+    q: 'Включён ли НДС 16% в расчёт стоимости?',
+    a: 'Внутренние перевозки по Казахстану стандартно включают НДС 16%. Точную стоимость с учётом подачи транспорта и погрузки менеджер рассчитает за 15 минут.'
   }
 ]
 
@@ -163,10 +163,11 @@ usePageSeo({
             </h2>
 
             <div>
-              <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2">
+              <label for="rail-from" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2 cursor-pointer">
                 Откуда
               </label>
               <select
+                id="rail-from"
                 v-model="fromId"
                 class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm font-medium text-slate-900 focus:border-blue-600 focus:outline-none"
               >
@@ -175,10 +176,11 @@ usePageSeo({
             </div>
 
             <div>
-              <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2">
+              <label for="rail-to" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2 cursor-pointer">
                 Куда
               </label>
               <select
+                id="rail-to"
                 v-model="toId"
                 class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm font-medium text-slate-900 focus:border-blue-600 focus:outline-none"
               >

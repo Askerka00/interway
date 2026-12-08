@@ -40,7 +40,7 @@ const rate = computed(() => Number(usdRate.value) || 495)
 const dutyRatePercent = computed(() => (engineType.value === 'ev' ? 0 : currentAge.value.dutyRate))
 const dutyUsd = computed(() => Math.round(customsBaseUsd.value * (dutyRatePercent.value / 100)))
 const customsFeeKzt = 6 * MRP_2026
-const vatUsd = computed(() => Math.round((customsBaseUsd.value + dutyUsd.value) * 0.12))
+const vatUsd = computed(() => Math.round((customsBaseUsd.value + dutyUsd.value) * 0.16))
 
 const utilKzt = computed(() => (engineType.value === 'ev' ? 0 : Math.round(currentVolume.value.utilMrp * MRP_2026)))
 const regKzt = computed(() => Math.round(currentAge.value.regMrp * MRP_2026))
@@ -68,7 +68,7 @@ const whatsappCarUrl = computed(() => {
 const faqs = [
   {
     q: 'Как считается растаможка автомобиля в Казахстане в 2026 году?',
-    a: 'Итоговая сумма складывается из таможенной пошлины, НДС 12%, таможенного сбора, утилизационного сбора и первичной регистрации. Расчёт зависит от стоимости авто, возраста и объёма двигателя.'
+    a: 'Итоговая сумма складывается из таможенной пошлины, НДС 16%, таможенного сбора, утилизационного сбора и первичной регистрации. Расчёт зависит от стоимости авто, возраста и объёма двигателя.'
   },
   {
     q: 'Есть ли льготы на растаможку электромобилей в Казахстане?',
@@ -84,7 +84,7 @@ const relatedTools = TOOLS_DATA.filter((x) => x.slug !== 'car-customs-calculator
 
 usePageSeo({
   title: 'Калькулятор растаможки авто в Казахстане 2026 | INTER WAY',
-  description: 'Удобный калькулятор растаможки авто в Казахстане на 2026 год: быстрый расчёт пошлины, НДС 12%, утильсбора и первичной регистрации в тенге и долларах.',
+  description: 'Удобный калькулятор растаможки авто в Казахстане на 2026 год: быстрый расчёт пошлины, НДС 16%, утильсбора и первичной регистрации в тенге и долларах.',
   path: '/tools/car-customs-calculator',
   keywords: 'калькулятор растаможки авто в казахстане 2026, растаможка авто казахстан калькулятор, сколько стоит растаможка авто в рк, утильсбор казахстан 2026',
   breadcrumbs: [
@@ -240,7 +240,7 @@ usePageSeo({
                   <span class="font-bold text-white">${{ dutyUsd.toLocaleString('ru-RU') }}</span>
                 </div>
                 <div class="flex justify-between text-gray-300">
-                  <span>НДС 12%</span>
+                  <span>НДС 16%</span>
                   <span class="font-bold text-white">${{ vatUsd.toLocaleString('ru-RU') }}</span>
                 </div>
                 <div class="flex justify-between text-gray-300">

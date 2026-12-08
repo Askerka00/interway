@@ -60,8 +60,8 @@ const relatedTools = [
 ]
 
 usePageSeo({
-  title: 'Калькулятор объёма груза м³ и паллет в фуру и контейнер | INTER WAY',
-  description: 'Простой онлайн-калькулятор объема груза в кубометрах по размерам коробок или паллет. Узнайте, какой транспорт подойдет под ваш груз.',
+  title: 'Калькулятор объёма груза (м3) и паллет онлайн | INTER WAY',
+  description: 'Расчёт кубатуры груза в м3 по размерам коробок и паллет. Узнайте, сколько паллет или коробок войдёт в фуру и контейнер 20/40 футов.',
   path: '/tools/cbm-pallet-calculator',
   keywords: 'расчет объема груза м3 калькулятор, калькулятор объема и веса груза, расчет паллет в фуре, сколько паллет входит в фуру',
   breadcrumbs: [
@@ -128,27 +128,27 @@ usePageSeo({
 
             <div class="grid grid-cols-3 gap-4">
               <div>
-                <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2">Длина (см)</label>
-                <input v-model.number="lengthCm" data-clarity-unmask="true" type="number" min="1" class="w-full rounded-xl border border-slate-300 px-4 py-3 text-base font-bold text-slate-900 focus:border-blue-600 focus:outline-none" />
+                <label for="cbm-length" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2 cursor-pointer">Длина (см)</label>
+                <input id="cbm-length" v-model.number="lengthCm" data-clarity-unmask="true" type="number" min="1" class="w-full rounded-xl border border-slate-300 px-4 py-3 text-base font-bold text-slate-900 focus:border-blue-600 focus:outline-none" />
               </div>
               <div>
-                <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2">Ширина (см)</label>
-                <input v-model.number="widthCm" data-clarity-unmask="true" type="number" min="1" class="w-full rounded-xl border border-slate-300 px-4 py-3 text-base font-bold text-slate-900 focus:border-blue-600 focus:outline-none" />
+                <label for="cbm-width" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2 cursor-pointer">Ширина (см)</label>
+                <input id="cbm-width" v-model.number="widthCm" data-clarity-unmask="true" type="number" min="1" class="w-full rounded-xl border border-slate-300 px-4 py-3 text-base font-bold text-slate-900 focus:border-blue-600 focus:outline-none" />
               </div>
               <div>
-                <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2">Высота (см)</label>
-                <input v-model.number="heightCm" data-clarity-unmask="true" type="number" min="1" class="w-full rounded-xl border border-slate-300 px-4 py-3 text-base font-bold text-slate-900 focus:border-blue-600 focus:outline-none" />
+                <label for="cbm-height" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2 cursor-pointer">Высота (см)</label>
+                <input id="cbm-height" v-model.number="heightCm" data-clarity-unmask="true" type="number" min="1" class="w-full rounded-xl border border-slate-300 px-4 py-3 text-base font-bold text-slate-900 focus:border-blue-600 focus:outline-none" />
               </div>
             </div>
 
             <div class="grid grid-cols-2 gap-4">
               <div>
-                <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2">Вес 1 места (кг)</label>
-                <input v-model.number="weightOneKg" data-clarity-unmask="true" type="number" min="1" class="w-full rounded-xl border border-slate-300 px-4 py-3 text-base font-bold text-slate-900 focus:border-blue-600 focus:outline-none" />
+                <label for="cbm-weight" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2 cursor-pointer">Вес 1 места (кг)</label>
+                <input id="cbm-weight" v-model.number="weightOneKg" data-clarity-unmask="true" type="number" min="1" class="w-full rounded-xl border border-slate-300 px-4 py-3 text-base font-bold text-slate-900 focus:border-blue-600 focus:outline-none" />
               </div>
               <div>
-                <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2">Количество мест (шт)</label>
-                <input v-model.number="quantity" data-clarity-unmask="true" type="number" min="1" class="w-full rounded-xl border border-slate-300 px-4 py-3 text-base font-bold text-slate-900 focus:border-blue-600 focus:outline-none" />
+                <label for="cbm-quantity" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2 cursor-pointer">Количество мест (шт)</label>
+                <input id="cbm-quantity" v-model.number="quantity" data-clarity-unmask="true" type="number" min="1" class="w-full rounded-xl border border-slate-300 px-4 py-3 text-base font-bold text-slate-900 focus:border-blue-600 focus:outline-none" />
               </div>
             </div>
           </div>
@@ -223,7 +223,7 @@ usePageSeo({
               Белая доставка из Китая →
             </NuxtLink>
             <NuxtLink to="/services/customs" class="rounded-2xl border border-slate-200 p-4 text-sm font-bold text-slate-800 hover:border-blue-500 hover:text-blue-600 transition-colors">
-              Таможенное оформление и НДС 12% →
+              Таможенное оформление и НДС 16% →
             </NuxtLink>
             <NuxtLink to="/routes/china-almaty" class="rounded-2xl border border-slate-200 p-4 text-sm font-bold text-slate-800 hover:border-blue-500 hover:text-blue-600 transition-colors">
               Доставка Китай → Алматы →

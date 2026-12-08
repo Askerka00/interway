@@ -26,7 +26,7 @@ const ROUTE_TOOLS = {
   customs: {
     to: '/tools/customs-calculator',
     title: 'Калькулятор растаможки',
-    desc: 'Расчет пошлины, сбора и НДС 12% при ввозе в Казахстан.'
+    desc: 'Расчет пошлины, сбора и НДС 16% при ввозе в Казахстан.'
   },
   container: {
     to: '/tools/container-load-calculator',

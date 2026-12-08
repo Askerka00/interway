@@ -30,7 +30,7 @@ const effectiveDutyRate = computed(() => (customDutyRate.value !== null ? custom
 const customsValueUsd = computed(() => (Number(invoiceUsd.value) || 0) + (Number(deliveryUsd.value) || 0))
 const customsFeeUsd = 50
 const dutyUsd = computed(() => Math.round(customsValueUsd.value * (effectiveDutyRate.value / 100)))
-const vatUsd = computed(() => Math.round((customsValueUsd.value + customsFeeUsd + dutyUsd.value) * 0.12))
+const vatUsd = computed(() => Math.round((customsValueUsd.value + customsFeeUsd + dutyUsd.value) * 0.16))
 const totalUsd = computed(() => customsFeeUsd + dutyUsd.value + vatUsd.value)
 const totalKzt = computed(() => Math.round(totalUsd.value * (Number(usdRate.value) || 495)))
 
@@ -46,8 +46,8 @@ const whatsappCustomsUrl = computed(() => {
 
 const faqs = [
   {
-    q: 'Как рассчитывается НДС 12% при растаможке товара?',
-    a: 'НДС 12% начисляется на общую сумму: стоимость товара по счёту + стоимость доставки до границы + таможенная пошлина + таможенный сбор.'
+    q: 'Как рассчитывается НДС 16% при растаможке товара?',
+    a: 'НДС 16% начисляется на общую сумму: стоимость товара по счёту + стоимость доставки до границы + таможенная пошлина + таможенный сбор.'
   },
   {
     q: 'От чего зависит ставка таможенной пошлины?',
@@ -67,7 +67,7 @@ const relatedTools = [
 
 usePageSeo({
   title: 'Калькулятор растаможки товара в Казахстане 2026 | INTER WAY',
-  description: 'Простой онлайн-калькулятор растаможки товаров в Казахстане: рассчитайте примерную сумму таможенной пошлины и НДС 12% при ввозе груза.',
+  description: 'Простой онлайн-калькулятор растаможки товаров в Казахстане: рассчитайте примерную сумму таможенной пошлины и НДС 16% при ввозе груза.',
   path: '/tools/customs-calculator',
   keywords: 'таможенный калькулятор казахстан 2026, калькулятор растаможки товаров казахстан, расчет таможенных платежей рк онлайн',
   breadcrumbs: [
@@ -115,10 +115,11 @@ usePageSeo({
             </h2>
 
             <div>
-              <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2">
+              <label for="customs-category" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2 cursor-pointer">
                 Какой товар планируете ввозить
               </label>
               <select
+                id="customs-category"
                 v-model="selectedCategoryId"
                 @change="customDutyRate = null"
                 class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm font-medium text-slate-900 focus:border-blue-600 focus:outline-none"
@@ -134,10 +135,11 @@ usePageSeo({
 
             <div class="grid sm:grid-cols-2 gap-4">
               <div>
-                <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2">
+                <label for="customs-invoice" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2 cursor-pointer">
                   Стоимость товара ($)
                 </label>
                 <input
+                  id="customs-invoice"
                   v-model.number="invoiceUsd"
                   type="number"
                   min="0"
@@ -147,10 +149,11 @@ usePageSeo({
                 />
               </div>
               <div>
-                <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2">
+                <label for="customs-delivery" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2 cursor-pointer">
                   Стоимость доставки ($)
                 </label>
                 <input
+                  id="customs-delivery"
                   v-model.number="deliveryUsd"
                   type="number"
                   min="0"
@@ -163,10 +166,11 @@ usePageSeo({
 
             <div class="grid sm:grid-cols-2 gap-4">
               <div>
-                <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2">
+                <label for="customs-duty" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2 cursor-pointer">
                   Ставка пошлины (%)
                 </label>
                 <input
+                  id="customs-duty"
                   :value="effectiveDutyRate"
                   @input="customDutyRate = Number(($event.target as HTMLInputElement).value) || 0"
                   type="number"
@@ -178,10 +182,11 @@ usePageSeo({
                 />
               </div>
               <div>
-                <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2">
+                <label for="customs-usd" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2 cursor-pointer">
                   Курс USD / KZT (₸)
                 </label>
                 <input
+                  id="customs-usd"
                   v-model.number="usdRate"
                   type="number"
                   min="100"
@@ -209,7 +214,7 @@ usePageSeo({
                   <span class="font-bold text-white">~${{ dutyUsd.toLocaleString('ru-RU') }}</span>
                 </div>
                 <div class="flex items-center justify-between py-2 border-b border-white/10">
-                  <span class="text-gray-400">НДС 12%:</span>
+                  <span class="text-gray-400">НДС 16%:</span>
                   <span class="font-bold text-white">~${{ vatUsd.toLocaleString('ru-RU') }}</span>
                 </div>
               </div>

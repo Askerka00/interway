@@ -101,7 +101,7 @@ const faqs = [
   },
   {
     q: 'Включена ли растаможка в расчёт калькулятора?',
-    a: 'Калькулятор показывает ориентировочную стоимость самой доставки. Таможенная пошлина и НДС 12% рассчитываются отдельно — их можно оценить в нашем таможенном калькуляторе.'
+    a: 'Калькулятор показывает ориентировочную стоимость самой доставки. Таможенная пошлина и НДС 16% рассчитываются отдельно — их можно оценить в нашем таможенном калькуляторе.'
   }
 ]
 
@@ -112,8 +112,8 @@ const relatedTools = [
 ]
 
 usePageSeo({
-  title: 'Калькулятор доставки грузов из Китая и мира в РК | INTER WAY',
-  description: 'Удобный онлайн-калькулятор ориентировочной стоимости доставки грузов из Китая, Турции, России и Европы в Алматы и Астану.',
+  title: 'Расчёт доставки грузов из Китая в Казахстан онлайн | INTER WAY',
+  description: 'Калькулятор стоимости доставки грузов из Китая, Турции, России и Европы в Алматы и Астану. Сроки по авто, ЖД и авиа за 10 секунд.',
   path: '/tools/delivery-calculator',
   keywords: 'калькулятор доставки из китая в казахстан, рассчитать стоимость доставки из китая, калькулятор карго казахстан, калькулятор доставки из турции в казахстан',
   breadcrumbs: [
@@ -143,7 +143,7 @@ usePageSeo({
 
         <div class="max-w-3xl">
           <h1 class="text-3xl font-bold leading-tight md:text-5xl">
-            Калькулятор стоимости доставки грузов
+            Калькулятор доставки грузов из Китая и мира в Казахстан
           </h1>
           <p class="mt-4 text-lg text-gray-300 max-w-2xl">
             Укажите направление, примерный вес и объем вашего груза, чтобы сразу увидеть ориентировочный диапазон стоимости перевозки.
@@ -162,10 +162,11 @@ usePageSeo({
             </h2>
 
             <div>
-              <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2">
+              <label for="delivery-origin" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2 cursor-pointer">
                 Откуда отправляем
               </label>
               <select
+                id="delivery-origin"
                 v-model="selectedOriginId"
                 class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm font-medium text-slate-900 focus:border-blue-600 focus:outline-none"
               >
@@ -213,10 +214,11 @@ usePageSeo({
 
             <div class="grid grid-cols-2 gap-4">
               <div>
-                <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2">
+                <label for="delivery-weight" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2 cursor-pointer">
                   Примерный вес (кг)
                 </label>
                 <input
+                  id="delivery-weight"
                   v-model.number="weightKg"
                   type="number"
                   min="1"
@@ -226,10 +228,11 @@ usePageSeo({
                 />
               </div>
               <div>
-                <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2">
+                <label for="delivery-volume" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-2 cursor-pointer">
                   Объем (м³)
                 </label>
                 <input
+                  id="delivery-volume"
                   v-model.number="volumeCbm"
                   type="number"
                   min="0.1"

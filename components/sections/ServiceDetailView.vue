@@ -15,7 +15,7 @@ const TOOL_CARDS = {
   carCustoms: {
     to: '/tools/car-customs-calculator',
     title: 'Калькулятор растаможки авто',
-    desc: 'Расчет пошлины, НДС 12%, утильсбора и первичной регистрации авто в 2026 году.'
+    desc: 'Расчет пошлины, НДС 16%, утильсбора и первичной регистрации авто в 2026 году.'
   },
   delivery: {
     to: '/tools/delivery-calculator',
@@ -25,7 +25,7 @@ const TOOL_CARDS = {
   customs: {
     to: '/tools/customs-calculator',
     title: 'Калькулятор растаможки',
-    desc: 'Расчет таможенного сбора, ввозной пошлины и НДС 12% в РК.'
+    desc: 'Расчет таможенного сбора, ввозной пошлины и НДС 16% в РК.'
   },
   container: {
     to: '/tools/container-load-calculator',
