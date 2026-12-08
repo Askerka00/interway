@@ -12,9 +12,6 @@ const prerenderRoutes = [
   '/services/warehouse',
   '/services/white-delivery-china',
   '/services/consolidated-cargo',
-  '/services/customs-auto-china',
-  '/services/customs-auto-korea',
-  '/services/customs-auto-uae',
   '/routes',
   '/routes/china-almaty',
   '/routes/china-astana',
@@ -36,7 +33,6 @@ const prerenderRoutes = [
   '/tools/rail-distance-calculator',
   '/tools/container-load-calculator',
   '/tools/tnved-directory',
-  '/tools/car-customs-calculator',
   '/contacts',
   '/privacy',
   '/sitemap.xml'

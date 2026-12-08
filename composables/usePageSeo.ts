@@ -49,7 +49,7 @@ export function usePageSeo(options: {
       url: COMPANY_INFO.url,
       logo: `${COMPANY_INFO.url}/android-chrome-192x192.png`,
       image: `${COMPANY_INFO.url}/android-chrome-192x192.png`,
-      description: 'Международная логистическая компания в Алматы и Казахстане: авто, ЖД, авиа и морские грузоперевозки из Китая, Турции, Европы, России и ОАЭ, таможенное оформление и растаможка авто с НДС 16%.',
+      description: 'Международная логистическая компания в Алматы и Казахстане: авто, ЖД, авиа и морские грузоперевозки из Китая, Турции, Европы, России и ОАЭ, таможенное оформление грузов с НДС 16%.',
       telephone: COMPANY_INFO.phone,
       email: COMPANY_INFO.email,
       priceRange: '$$',
