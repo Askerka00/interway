@@ -1,0 +1,1 @@
+import{_ as o}from"./BOfpTm9u.js";import{e,j as r,o as t}from"./DQYS8xUA.js";import"./CSM1b8cT.js";import"./DqeIp8-a.js";import"./BTWXToNv.js";import"./_7VXo_44.js";const f=e({__name:"warehouse",setup(a){return(s,m)=>(t(),r(o,{slug:"warehouse"}))}});export{f as default};

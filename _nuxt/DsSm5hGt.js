@@ -1,0 +1,1 @@
+import{_ as r}from"./BOfpTm9u.js";import{e as o,j as a,o as t}from"./DQYS8xUA.js";import"./CSM1b8cT.js";import"./DqeIp8-a.js";import"./BTWXToNv.js";import"./_7VXo_44.js";const l=o({__name:"air-rail",setup(e){return(i,m)=>(t(),a(r,{slug:"air-rail"}))}});export{l as default};

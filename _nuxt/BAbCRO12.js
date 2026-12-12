@@ -1,0 +1,1 @@
+import{_ as o}from"./BOfpTm9u.js";import{e as t,j as r,o as s}from"./DQYS8xUA.js";import"./CSM1b8cT.js";import"./DqeIp8-a.js";import"./BTWXToNv.js";import"./_7VXo_44.js";const f=t({__name:"customs",setup(e){return(m,p)=>(s(),r(o,{slug:"customs"}))}});export{f as default};

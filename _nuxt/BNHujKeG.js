@@ -1,0 +1,1 @@
+import{_ as o}from"./BOfpTm9u.js";import{e as r,j as t,o as e}from"./DQYS8xUA.js";import"./CSM1b8cT.js";import"./DqeIp8-a.js";import"./BTWXToNv.js";import"./_7VXo_44.js";const u=r({__name:"road",setup(a){return(m,p)=>(e(),t(o,{slug:"road"}))}});export{u as default};
